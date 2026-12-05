@@ -1,0 +1,14 @@
+providers/google/src/airflow/providers/google/cloud/operators/bigtable.py
+  h_578feb921d644c 468-470,508-509
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "cf42893ddc268043058efe71705ba22e06672dd7",
+  "prompts": {},
+  "humans": {
+    "h_578feb921d644c": {
+      "author": "NAYAN SHARMA <nayansharma8123@gmail.com>"
+    }
+  }
+}
